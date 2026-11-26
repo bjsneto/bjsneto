@@ -1,8 +1,4 @@
-
-<img src="https://img.shields.io/static/v1?label=Overview&message=BJSNETO&color=f8efd4&style=for-the-badge&logo=GitHub" alt="GitHub Badge">
-
-[![My Awesome Stats](https://awesome-github-stats.azurewebsites.net/user-stats/bjsneto?cardType=github&theme=dracula&fontFamily=&preferLogin=false)](https://git.io/awesome-stats-card)
-
+[![bjsneto's GitHub stats](https://gitshine.com/card/bjsneto?theme=dracula)](https://gitshine.com/stats/bjsneto)
 ---
 * 🎓 **MBA in Software Architecture** – Full Cycle (FCTECH)
   _Specialization in High-Performance Systems & Scalability_
