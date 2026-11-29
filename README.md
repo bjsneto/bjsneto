@@ -16,7 +16,6 @@
 
 ---
 ## Get in Touch  
-📧 Email: [bjsnetinho@gmail.com](mailto:bjsnetinho@gmail.com)  
 🔗 LinkedIn: [bjsneto](https://www.linkedin.com/in/bjsneto)  
 ---
 
