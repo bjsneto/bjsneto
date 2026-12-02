@@ -13,9 +13,3 @@
   _Intensive Training on Software Development Life Cycle (SDLC)_
 * 🎓 **MBA in Object-Oriented Programming** – UNICIV 
 * 🎓 **Associate Degree in Systems Analysis and Development** – FMU
-
----
-## Get in Touch  
-🔗 LinkedIn: [bjsneto](https://www.linkedin.com/in/bjsneto)  
----
-
